@@ -24,11 +24,19 @@
     font-display: swap;
 }
 
+@font-face {
+    font-family: "JetBrains Mono Bold";
+    src: url("../fonts/JetBrainsMono-Bold.woff2") format("woff2");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
 
 /* settting up the sizing for our header */
 body {
     margin: 0;
     padding: 0;
+    background-image: url(../images/florian-olivo-4hbJ-eymZ1o-unsplash\ .jpg);
 }
 
 /* header bar code */
@@ -67,7 +75,13 @@ body {
 
 /* greeting text code */
 .greeting-text {
-    font-family: "JetBrains Mono Medium", sans-serif;
-    font-size: 500%;
+    font-family: "JetBrains Mono Bold", sans-serif;
+    font-size: 400%;
+    color: white;
+}
+
+.sub-greeting-text {
+    font-family: "JetBrains Mono Regular", sans-serif;
+    font-size: 300%;
     color: white;
 }
