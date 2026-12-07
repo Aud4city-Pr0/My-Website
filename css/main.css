@@ -73,6 +73,51 @@ body {
     padding: 0;
 }
 
+.projects-container {
+
+    width: 50%;
+    height: 550px;
+
+    margin-left: 25%;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 100px 200px;
+    gap: 0;
+
+    padding: 0 20px;
+    box-sizing: border-box;
+    border-radius: 8px;
+
+    background-color: white;
+}
+
+.project-box-one {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+
+    margin: 0;
+    
+    width: 150%;
+    height: 150%;
+
+    border: solid;
+    border-color: #cbc9c9;
+
+    display: flex;
+    border-radius: 8px;
+    background-color: #e7e7e7;
+}
+
+.title-text-one {
+    margin-top: 180px;
+    margin-left: 10px;
+    display: flex;
+
+    font-family: "JetBrains Mono Bold", sans-serif;
+    font-size: 110%;
+}
+
 /* greeting text code */
 .greeting-text {
     font-family: "JetBrains Mono Bold", sans-serif;
@@ -86,4 +131,10 @@ body {
     font-size: 300%;
     color: white;
     text-shadow: 4px 4px  #1f1f1f;
+}
+
+.header-text {
+    font-family: "JetBrains Mono Bold", sans-serif;
+    font-size: 150%;
+    color: black;
 }
