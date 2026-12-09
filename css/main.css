@@ -105,6 +105,7 @@ body {
     display: flex;
     flex-direction: column;
     overflow: hidden;
+    box-shadow: 5px 10px 15px #1f1f1f;
 }
 
 .project-image-1 {
@@ -133,12 +134,14 @@ body {
     color: white;
     border-radius: 6px;
     font-family: "JetBrains Mono Regular", sans-serif;
-    font-size: 50;
+    font-size: 20px;
     background-color: #4989ff;
+    transition-duration: 0.4s;
 }
 
 .project-link-button:hover, .project-link-button:active {
   background-color: #76a0ef;
+  color: white;
 }
 
 .project-box-two {
@@ -157,6 +160,7 @@ body {
     display: flex;
     flex-direction: column;
     overflow: hidden;
+    box-shadow: 5px 10px 15px #1f1f1f;
 }
 
 .project-image-2 {
