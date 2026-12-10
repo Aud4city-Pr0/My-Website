@@ -73,6 +73,11 @@ body {
     padding: 0;
 }
 
+.nav-link {
+    text-decoration: none;
+    color: white;
+}
+
 .projects-container {
     width: 60%;
     height: auto;
@@ -180,14 +185,14 @@ body {
     font-family: "JetBrains Mono Bold", sans-serif;
     font-size: 400%;
     color: white;
-    text-shadow: 4px 4px  #1f1f1f;
+    text-shadow: 4px 4px 8px #1f1f1f;
 }
 
 .sub-greeting-text {
     font-family: "JetBrains Mono Regular", sans-serif;
     font-size: 300%;
     color: white;
-    text-shadow: 4px 4px  #1f1f1f;
+    text-shadow: 4px 4px 8px #1f1f1f;
 }
 
 .header-text {
