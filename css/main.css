@@ -76,6 +76,14 @@ body {
 .nav-link {
     text-decoration: none;
     color: white;
+    font-family: "JetBrains Mono Regular", sans-serif;
+    font-size: 120%;
+}
+
+.credit-text {
+    color: white;
+    font-family: "JetBrains Mono Regular", sans-serif;
+    font-size: 120%;
 }
 
 .projects-container {
@@ -179,6 +187,45 @@ body {
     font-family: "JetBrains Mono Bold", sans-serif;
     font-size: 110%;
 }
+
+.project-box-three {
+    grid-column: 3 / 3;
+    grid-row: 2 / 3;
+
+    margin: 0;
+    
+    width: 100%;
+    height: fit-content;
+
+    border: solid 2px #cbc9c9;
+    border-radius: 8px;
+    background-color: #e7e7e7;
+
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 5px 10px 15px #1f1f1f;
+}
+
+.project-image-3 {
+    width: 100%;
+    height: auto;
+    background-color: #749d5f;
+}
+
+.title-text-three {
+    margin: 12px 12px 0 12px;
+    font-family: "JetBrains Mono Bold", sans-serif;
+    font-size: 110%;
+}
+
+.bottom-footer {
+    text-align: center;
+    padding: 3px;
+    background-color: #1f1f1f;   
+    color: white;
+}
+
 
 /* greeting text code */
 .greeting-text {
